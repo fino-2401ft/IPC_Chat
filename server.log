@@ -1,0 +1,17 @@
+[05:53:09] [Socket] Server listening on port 8080...
+[05:53:23] [Socket] bind() failed: 10048
+[05:55:56] [Socket] Server listening on port 8080...
+[05:56:18] [Socket] Client connected (fd=200)
+[06:02:27] [Socket] Client disconnected (fd=200)
+[06:19:32] [Socket] Server listening on port 8080...
+[06:19:39] [Socket] bind() failed: 10048
+[06:20:08] [Socket] Server listening on port 8080...
+[06:20:12] [Socket] Client connected (fd=200)
+[06:20:28] [Socket] Client connected (fd=204)
+[06:20:39] [Socket] bob -> ALL: 1234
+[06:20:44] [Socket] bob -> ALL: Hi 
+[2025-10-30 16:48:15] [CHAT_MANAGER] Loaded 7 users
+[2025-10-30 16:48:15] [CHAT_MANAGER] Loaded 6 groups
+[2025-10-30 16:48:18] Starting server in SOCKET mode
+[2025-10-30 16:48:18] Socket server listening on port 8888
+[2025-10-30 16:48:28] [SERVER] qa connected

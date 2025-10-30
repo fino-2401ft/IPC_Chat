@@ -1,0 +1,2 @@
+[18:58] bob: hi qa
+[18:58] qa: ok bob
